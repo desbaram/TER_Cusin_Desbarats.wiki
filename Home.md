@@ -85,3 +85,66 @@ Pour la prochaine fois :
 - Test automation
 
 - Check what can be done from the Task model
+
+* 06/05
+(1) traduire les questions en anglais / japonais
+(1.5) Un bouton j'ai pas envie de répondre
+(2) prévoir la seconde question (ouverte) => Si vous le souhaitez, inscrivez quelques mots sur la journée d'hier dans votre journal (pour expliquer votre réponse)
+(3) réfléchir à la mise en place d'une collecte des données.
+“Acceptez vous d'envoyer vos données de la semaine dernière à l'université ?”
+(4) menu paramètre
+(4.1) paramétrage de l'heure
+(4.2) langue
+(4.3) ajouter un pseudo ou nom d’utilisateur
+​(5) compléter, documenter
+(6) calcul de l'état de la personne
+(7) Nb questions fermées par jour.
+(8) correction des phase de teste 
+
+* 11/05
+quel langue on souhaite utiliser 
+changer les boutons langue 
+collecte de donnée 
+page profil 
+quelque paramètre 
+changer le aujoud’hui
+reformuler les messages d'accueil 
+en japonais avoir quelqu’un qui parle sur la 1ere page sur le fond 
+un robot en fr ou en anglais éventuellement paramétrable 
+(1) Correction des phrases françaises
+(2) Menu langue
+(3) Collecte de données
+(4) Fond de la 1ère page : mikou chan si en japonais, Robot si français ou anglais (éventuellement paramétrable) (attention au droit)
+(5) L'utilisateur doit pouvoir consulter ce qu'il a écrit dans son journal/modifier/effacer....
+Que voulez vous faire :
+Répondre à la question du jour
+Accéder au journal
+(10) : permettre à l'utilisateur de télécharger un avatar
+(11) dans le journal, ajouter la possibilité de mettre une/des photos
+Partage avec autre chose que ton téléphone ?
+
+* 17/05
+(1) gestion de l’historique 
+(2) choix du pseudo 
+(3) envoi des données 
+(4) faire arbre des tâches ! 
+(5) changer route dans le journal 
+
+* 20/05
+(1) faire un jeu 
+(2) continuer la semaine pro 
+(3) aide sur le programme 
+(4) continuer l’envoie de donnée 
+
+* 28/05
+Avancer envoie de donnée
+
+* 1/06
+FINIR LES PAPIERS 
+avancer sur l’envoie des données et sur le jeu 
+
+* 9/06 
+finir les dossier 
+finir le jeu
+finir la base de donnée
+implémenter 
