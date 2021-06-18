@@ -28,7 +28,7 @@ The University of Kobe in Japan has developed an application that takes daily ne
 * [Le manuel d'utilisation](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Manuel_dutilisation.pdf)
 * [Le manuel d'installation ](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Manuel_dinstallation.pdf)
 * [Le plan de tests](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Plan_de_test.pdf)
-* La documentation interne du code
+* La documentation interne du code (branche master du GitHub)
 * [Le rapport de projet](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Rapport_final.pdf)
 * [Le résumé en français](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/R%C3%A9sum%C3%A9.pdf)
 * [Le résumé en anglais](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Abstract.pdf)
