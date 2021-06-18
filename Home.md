@@ -174,6 +174,8 @@ finir les dossiers
 
 finir le jeu
 
-finir la base de donnée
+* 16/06
 
-implémenter 
+Finir les papiers
+
+essayer de faire l'envoie des données
