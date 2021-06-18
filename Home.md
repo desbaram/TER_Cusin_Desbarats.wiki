@@ -25,16 +25,14 @@ The University of Kobe in Japan has developed an application that takes daily ne
 * [Le cahier des charges;](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Cahier-des-charges.pdf)
 * [Le cahier de recette](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Cahier-de-recette.pdf)
 * [La conception détaillée/Plan de développement](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Plan_de_d%C3%A9veloppement.pdf)
-* Le manuel d'utilisation
-* Le manuel d'installation
-* Le plan de tests
+* [Le manuel d'utilisation](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Manuel_dutilisation.pdf)
+* [Le manuel d'installation ](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Manuel_dinstallation.pdf)
+* [Le plan de tests](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Plan_de_test.pdf)
 * La documentation interne du code
-* Le code sources du programme
-* Le rapport de projet
-* Le résumé en français et en anglais ;
+* [Le rapport de projet](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Rapport_final.pdf)
+* [Le résumé en français](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/R%C3%A9sum%C3%A9.pdf)
+* [Le résumé en anglais](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Abstract.pdf)
 * La vidéo de démonstration;
-Les modèles de documents sont disponible sur la page des projets TER WIC.
-
 
 ## Diaporama ##
 
