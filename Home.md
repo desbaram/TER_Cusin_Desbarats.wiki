@@ -32,7 +32,7 @@ The University of Kobe in Japan has developed an application that takes daily ne
 * [Le rapport de projet](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Rapport_final.pdf)
 * [Le résumé en français](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/R%C3%A9sum%C3%A9.pdf)
 * [Le résumé en anglais](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Abstract.pdf)
-* La vidéo de démonstration;
+* [La vidéo de démonstration](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/demo_Mikou-chan.mp4)
 
 ## Diaporama ##
 
