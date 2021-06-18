@@ -64,25 +64,27 @@ Import des questions
 
 Avancement de la doc
 
+2 nouveaux étudiants sont incorporé au projet
+
 * 18/03
 
 Pour la prochaine fois :
 
 @Mélanie, Suzy
 
-- Import des questions
+Import des questions
 
-- Avancement de la doc
+Avancement de la doc
 
 @Tom 
 
-- Avancer la reconnaissance vocale
+Avancer la reconnaissance vocale
 
 @Mark Edward
 
-- Test automation
+Test automation
 
-- Check what can be done from the Task model
+Check what can be done from the Task model
 
 * 06/05
 
