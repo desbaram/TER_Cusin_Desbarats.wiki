@@ -38,7 +38,7 @@ The University of Kobe in Japan has developed an application that takes daily ne
 
 Votre diaporama au format suivant PDF 
 * [Soutenance intermédiaire](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/Un_ami_virtuel.pdf)
-* Soutenance Finale
+* [Soutenance Finale](https://bitbucket.org/ter-cusin-s-and-desbarats-m/ter/downloads/soutenance_TER.pdf)
 
 
 ## Compte-rendus des réunions ##
